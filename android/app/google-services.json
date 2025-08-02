@@ -1,0 +1,40 @@
+{
+  "project_info": {
+    "project_number": "1096932278947",
+    "firebase_url": "https://grii-sydney-app.firebaseio.com",
+    "project_id": "grii-sydney-app",
+    "storage_bucket": "grii-sydney-app.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1096932278947:android:09c0d9d0a84f5570acb516",
+        "android_client_info": {
+          "package_name": "org.griisydney.app"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1096932278947-csk3pg38aie7qacd2ldo4gvk0pu35qi3.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCS6QqpgmopAhd2disXPHtH4UlD8tLqFQc"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1096932278947-csk3pg38aie7qacd2ldo4gvk0pu35qi3.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

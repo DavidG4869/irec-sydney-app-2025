@@ -1,0 +1,8 @@
+flutter_native_splash:
+  android: true
+  ios: false
+  web: false
+
+  color: "#28465C"
+  image: "images/LaunchScreen-Center.png"
+ 
